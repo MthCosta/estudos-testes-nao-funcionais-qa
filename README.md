@@ -4,8 +4,6 @@
 
 ## 📝 Objetivo do Repositório:
 
-Enquanto os testes funcionais validam **o que** o sistema faz (regras de negócio), os testes não funcionais avaliam **como** o sistema se comporta sob diferentes condições de uso, carga, segurança, infraestrutura, etc.
-
 Este espaço serve como uma base de conhecimento para consolidar conceitos essenciais de Qualidade de Software (QA), incluindo:
 * Análise de requisitos implícitos e explícitos;
 * Definição de métricas, limiares e SLAs (Service Level Agreements);
@@ -26,7 +24,7 @@ Abaixo está o acompanhamento dos temas estudados e documentados neste repositó
 | **05. Confiabilidade** | Maturidade, Disponibilidade, Tolerância a falhas, Recuperabilidade | 🔄 Em andamento | [Acessar notas](./05-confiabilidade/README.md) |
 | **06. Compatibilidade e Portabilidade** | Interoperabilidade, Coexistência, Adaptabilidade entre dispositivos | 🔄 Em andamento | [Acessar notas](./06-compatibilidade-portabilidade/README.md) |
 
-
+---
 ## 📂 Estrutura do Repositório:
 
 ```text
