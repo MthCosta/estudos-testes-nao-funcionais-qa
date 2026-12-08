@@ -1,14 +1,8 @@
 # 📚 Estudos em Testes Não Funcionais (Non-Functional Testing)
 
 > Repositório dedicado à documentação dos meus estudos, resumos teóricos, exemplos do dia a dia e práticas laboratoriais sobre **Testes Não Funcionais**, fundamentados nas características de qualidade da norma **ISO/IEC 25010**.
-
-## 📝 Objetivo do Repositório:
-
-Este espaço serve como uma base de conhecimento para consolidar conceitos essenciais de Qualidade de Software (QA), incluindo:
-* Análise de requisitos implícitos e explícitos;
-* Definição de métricas, limiares e SLAs (Service Level Agreements);
-* Avaliação de resiliência, degradação e recuperação de falhas;
-* Aplicação de testes desde as etapas iniciais do desenvolvimento (*Shift-Left Testing*).
+> 
+>Este espaço serve como uma base de conhecimento para consolidar conceitos essenciais de Qualidade de Software (QA)
 
 ---
 ## 🔖 Mapa de Estudos (Baseado na ISO/IEC 25010)
