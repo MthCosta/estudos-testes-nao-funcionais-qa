@@ -1,4 +1,4 @@
-# 🛡️ 05. Confiabilidade (Reliability)
+# 05. Confiabilidade (Reliability)
 
 > Notas de estudo sobre a característica de **Confiabilidade** da norma **ISO/IEC 25010**, suas subcaracterísticas (Maturidade, Disponibilidade, Recuperabilidade e Tolerância a Falhas) e estratégias de validação em Qualidade de Software (QA).
 
