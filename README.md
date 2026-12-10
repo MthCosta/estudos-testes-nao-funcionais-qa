@@ -15,7 +15,7 @@ Abaixo está o acompanhamento dos temas estudados e documentados neste repositó
 | **02. Eficiência de Desempenho** | Carga, Estresse, Pico (*Spike*), Resistência (*Soak*), Escalabilidade | 🔄 Em andamento | [Acessar notas](./02-desempenho/README.md) |
 | **03. Segurança** | Confidencialidade, Integridade, Autenticação, OWASP Top 10 | 🔄 Em andamento | [Acessar notas](./03-seguranca/README.md) |
 | **04. Usabilidade e Acessibilidade** | Operabilidade, Proteção contra erros, Diretrizes WCAG | 🔄 Em andamento | [Acessar notas](./04-usabilidade-acessibilidade/README.md) |
-| **05. Confiabilidade** | Maturidade, Disponibilidade, Tolerância a falhas, Recuperabilidade | 🔄 Em andamento | [Acessar notas](./05-confiabilidade/README.md) |
+| **05. Confiabilidade** | Maturidade, Disponibilidade, Tolerância a falhas, Recuperabilidade | ✅ Concluído | [Acessar notas](./05-confiabilidade/README.md) |
 | **06. Compatibilidade e Portabilidade** | Interoperabilidade, Coexistência, Adaptabilidade entre dispositivos | 🔄 Em andamento | [Acessar notas](./06-compatibilidade-portabilidade/README.md) |
 
 ---
